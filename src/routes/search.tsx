@@ -568,30 +568,30 @@ function Index() {
           ) : null}
 
           {selectedEstate ? (
-            <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[600] flex flex-col gap-2 sm:px-3">
+            <div className="pointer-events-none absolute inset-0 z-[600]">
               {active ? (
-                <div className="pointer-events-none px-3 sm:self-end sm:px-0">
-                  <div className="sm:w-[380px]">
-                    <DetailCard
-                      listing={active}
-                      mode={mode}
-                      districtSummary={activeDistrict}
-                      favorite={false}
-                      onToggleFavorite={() => undefined}
-                      onClose={() => setActiveId(null)}
-                    />
-                  </div>
+                <div className="absolute top-3 right-3 h-[44%] w-[min(340px,calc(100%-1.5rem))]">
+                  <DetailCard
+                    listing={active}
+                    mode={mode}
+                    districtSummary={activeDistrict}
+                    favorite={false}
+                    onToggleFavorite={() => undefined}
+                    onClose={() => setActiveId(null)}
+                  />
                 </div>
               ) : null}
-              <TransactionPanel
-                estate={selectedEstate}
-                transactions={estateTransactions}
-                loading={estateLoading}
-                activeId={activeId}
-                highlightId={highlightId}
-                onSelectTransaction={(id) => setActiveId((prev) => (prev === id ? null : id))}
-                onClose={() => selectEstate(null)}
-              />
+              <div className="absolute inset-x-0 bottom-0 h-[46%] sm:right-auto sm:bottom-3 sm:left-3 sm:h-[40%] sm:w-[min(440px,calc(100%-1.5rem))]">
+                <TransactionPanel
+                  estate={selectedEstate}
+                  transactions={estateTransactions}
+                  loading={estateLoading}
+                  activeId={activeId}
+                  highlightId={highlightId}
+                  onSelectTransaction={(id) => setActiveId((prev) => (prev === id ? null : id))}
+                  onClose={() => selectEstate(null)}
+                />
+              </div>
             </div>
           ) : null}
         </section>
@@ -741,4 +741,3 @@ function DatasetBadge({ manifest, className }: { manifest: Manifest | null; clas
     </div>
   );
 }
-

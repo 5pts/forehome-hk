@@ -72,7 +72,7 @@ export function TransactionPanel({
   return (
     <section
       aria-label={`${estate.name} recorded sale history`}
-      className="pointer-events-auto flex max-h-[min(62vh,32rem)] w-full flex-col overflow-hidden rounded-t-xl border border-b-0 border-border bg-card shadow-[var(--shadow-card)] transition-[transform,opacity] duration-200 ease-out motion-reduce:transition-none"
+      className="pointer-events-auto flex max-h-full w-full flex-col overflow-hidden rounded-t-xl border border-b-0 border-border bg-card shadow-[var(--shadow-card)] transition-[transform,opacity] duration-200 ease-out motion-reduce:transition-none sm:rounded-xl sm:border-b"
       style={{ animation: "forehome-dock 200ms ease-out" }}
     >
       <header className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 border-b border-border bg-surface px-3 py-2">
@@ -297,4 +297,3 @@ function TabButton({
     </button>
   );
 }
-

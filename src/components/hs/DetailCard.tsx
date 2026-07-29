@@ -73,7 +73,11 @@ export function DetailCard({
 
 
   return (
-    <div className="fh-enter pointer-events-auto max-h-[70dvh] w-full overflow-y-auto overflow-x-hidden rounded-xl border border-border bg-card shadow-[var(--shadow-pop)] scroll-slim">
+    <div
+      role="dialog"
+      aria-label="Transaction details"
+      className="fh-enter pointer-events-auto max-h-full w-full overflow-y-auto overflow-x-hidden rounded-xl border border-border bg-card shadow-[var(--shadow-pop)] scroll-slim"
+    >
       <div className="flex items-start gap-3 p-3">
         <PropertyImage
           listing={listing}
