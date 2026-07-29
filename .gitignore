@@ -32,3 +32,5 @@ forehome-deploy.tgz
 *.njsproj
 *.sln
 *.sw?
+
+.vercel

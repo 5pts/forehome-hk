@@ -57,13 +57,11 @@ export const Route = createFileRoute("/")({
   component: ModelPage,
 });
 
-const HERO = (() => {
-  const entries = Object.values(
-    (estatePhotoCatalog as { estates: Record<string, { estate: string; image: ListingImage }> })
-      .estates,
-  );
-  return entries[0];
-})();
+const HERO = (
+  estatePhotoCatalog as {
+    estates: Record<string, { estate: string; image: ListingImage }>;
+  }
+).estates.residencebelair;
 
 
 const FEATURE_COPY: { name: string; body: string }[] = [
@@ -231,9 +229,10 @@ function ModelPage() {
             <img
               src={HERO.image.url}
               alt={`Hong Kong residential buildings at ${HERO.estate}`}
-              loading="lazy"
+              loading="eager"
               decoding="async"
-              className="aspect-[4/3] w-full object-cover"
+              fetchPriority="high"
+              className="aspect-[4/3] w-full object-cover object-center"
             />
             <figcaption className="border-t border-border bg-card px-3 py-2 text-[10px] text-muted-foreground">
               Photo:{" "}
@@ -649,4 +648,3 @@ function NumberField({
     </div>
   );
 }
-
