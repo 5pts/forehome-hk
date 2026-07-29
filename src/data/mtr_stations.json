@@ -1,0 +1,1797 @@
+{
+  "source": {
+    "stationNamesAndLines": "MTR Corporation Limited via DATA.GOV.HK, mtr_lines_and_stations.csv",
+    "coordinates": "Lands Department Geo-Community Database iGeoCom; centroid of station access points",
+    "generatedAt": "2026-07-28T05:26:19.528Z"
+  },
+  "stations": [
+    {
+      "id": "ADM",
+      "nameEn": "Admiralty",
+      "latitude": 22.278957,
+      "longitude": 114.165214,
+      "lineCodes": [
+        "EAL",
+        "ISL",
+        "TWL",
+        "SIL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        },
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        },
+        {
+          "code": "SIL",
+          "name": "South Island Line",
+          "color": "#B5BD00"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "AIR",
+      "nameEn": "Airport",
+      "latitude": 22.315887,
+      "longitude": 113.936493,
+      "lineCodes": [
+        "AEL"
+      ],
+      "lines": [
+        {
+          "code": "AEL",
+          "name": "Airport Express",
+          "color": "#00888A"
+        }
+      ],
+      "accessPointCount": 10
+    },
+    {
+      "id": "AWE",
+      "nameEn": "AsiaWorld-Expo",
+      "latitude": 22.321935,
+      "longitude": 113.942245,
+      "lineCodes": [
+        "AEL"
+      ],
+      "lines": [
+        {
+          "code": "AEL",
+          "name": "Airport Express",
+          "color": "#00888A"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "AUS",
+      "nameEn": "Austin",
+      "latitude": 22.304452,
+      "longitude": 114.166523,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 13
+    },
+    {
+      "id": "CAB",
+      "nameEn": "Causeway Bay",
+      "latitude": 22.280108,
+      "longitude": 114.18387,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 10
+    },
+    {
+      "id": "CEN",
+      "nameEn": "Central",
+      "latitude": 22.281754,
+      "longitude": 114.158836,
+      "lineCodes": [
+        "ISL",
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 14
+    },
+    {
+      "id": "CHW",
+      "nameEn": "Chai Wan",
+      "latitude": 22.26444,
+      "longitude": 114.23699,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "CKT",
+      "nameEn": "Che Kung Temple",
+      "latitude": 22.374788,
+      "longitude": 114.186288,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "CSW",
+      "nameEn": "Cheung Sha Wan",
+      "latitude": 22.335304,
+      "longitude": 114.156569,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "CHH",
+      "nameEn": "Choi Hung",
+      "latitude": 22.334669,
+      "longitude": 114.208677,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "CIO",
+      "nameEn": "City One",
+      "latitude": 22.382803,
+      "longitude": 114.203457,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "DIH",
+      "nameEn": "Diamond Hill",
+      "latitude": 22.340166,
+      "longitude": 114.201596,
+      "lineCodes": [
+        "KTL",
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "DIS",
+      "nameEn": "Disneyland Resort",
+      "latitude": 22.31521,
+      "longitude": 114.04539,
+      "lineCodes": [
+        "DRL"
+      ],
+      "lines": [
+        {
+          "code": "DRL",
+          "name": "Disneyland Resort Line",
+          "color": "#E777CB"
+        }
+      ],
+      "accessPointCount": 1
+    },
+    {
+      "id": "ETS",
+      "nameEn": "East Tsim Sha Tsui",
+      "latitude": 22.296479,
+      "longitude": 114.173483,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 15
+    },
+    {
+      "id": "EXC",
+      "nameEn": "Exhibition Centre",
+      "latitude": 22.281417,
+      "longitude": 114.175457,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "FAN",
+      "nameEn": "Fanling",
+      "latitude": 22.492056,
+      "longitude": 114.138864,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "FOT",
+      "nameEn": "Fo Tan",
+      "latitude": 22.395288,
+      "longitude": 114.1982,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "FOH",
+      "nameEn": "Fortress Hill",
+      "latitude": 22.28825,
+      "longitude": 114.193805,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "HAH",
+      "nameEn": "Hang Hau",
+      "latitude": 22.315575,
+      "longitude": 114.264295,
+      "lineCodes": [
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "HFC",
+      "nameEn": "Heng Fa Chuen",
+      "latitude": 22.27681,
+      "longitude": 114.240005,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "HEO",
+      "nameEn": "Heng On",
+      "latitude": 22.418007,
+      "longitude": 114.22594,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "HIK",
+      "nameEn": "Hin Keng",
+      "latitude": 22.36367,
+      "longitude": 114.17091,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 1
+    },
+    {
+      "id": "HKU",
+      "nameEn": "HKU",
+      "latitude": 22.284763,
+      "longitude": 114.135423,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "HOM",
+      "nameEn": "Ho Man Tin",
+      "latitude": 22.310096,
+      "longitude": 114.18294,
+      "lineCodes": [
+        "KTL",
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "HOK",
+      "nameEn": "Hong Kong",
+      "latitude": 22.284429,
+      "longitude": 114.158036,
+      "lineCodes": [
+        "AEL",
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "AEL",
+          "name": "Airport Express",
+          "color": "#00888A"
+        },
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "HUH",
+      "nameEn": "Hung Hom",
+      "latitude": 22.302607,
+      "longitude": 114.181727,
+      "lineCodes": [
+        "EAL",
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        },
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 14
+    },
+    {
+      "id": "JOR",
+      "nameEn": "Jordan",
+      "latitude": 22.304767,
+      "longitude": 114.171703,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "KAT",
+      "nameEn": "Kai Tak",
+      "latitude": 22.330868,
+      "longitude": 114.199466,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "KSR",
+      "nameEn": "Kam Sheung Road",
+      "latitude": 22.434845,
+      "longitude": 114.063405,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "KET",
+      "nameEn": "Kennedy Town",
+      "latitude": 22.281483,
+      "longitude": 114.128627,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "KOW",
+      "nameEn": "Kowloon",
+      "latitude": 22.305027,
+      "longitude": 114.161308,
+      "lineCodes": [
+        "AEL",
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "AEL",
+          "name": "Airport Express",
+          "color": "#00888A"
+        },
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 12
+    },
+    {
+      "id": "KOB",
+      "nameEn": "Kowloon Bay",
+      "latitude": 22.323577,
+      "longitude": 114.21406,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "KOT",
+      "nameEn": "Kowloon Tong",
+      "latitude": 22.33693,
+      "longitude": 114.176476,
+      "lineCodes": [
+        "EAL",
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        },
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 11
+    },
+    {
+      "id": "KWF",
+      "nameEn": "Kwai Fong",
+      "latitude": 22.356872,
+      "longitude": 114.127804,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "KWH",
+      "nameEn": "Kwai Hing",
+      "latitude": 22.363076,
+      "longitude": 114.13121,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "KWT",
+      "nameEn": "Kwun Tong",
+      "latitude": 22.312061,
+      "longitude": 114.226536,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 16
+    },
+    {
+      "id": "LCK",
+      "nameEn": "Lai Chi Kok",
+      "latitude": 22.336665,
+      "longitude": 114.148477,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "LAK",
+      "nameEn": "Lai King",
+      "latitude": 22.348314,
+      "longitude": 114.12622,
+      "lineCodes": [
+        "TCL",
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "LAT",
+      "nameEn": "Lam Tin",
+      "latitude": 22.307046,
+      "longitude": 114.233056,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "LET",
+      "nameEn": "Lei Tung",
+      "latitude": 22.242727,
+      "longitude": 114.155637,
+      "lineCodes": [
+        "SIL"
+      ],
+      "lines": [
+        {
+          "code": "SIL",
+          "name": "South Island Line",
+          "color": "#B5BD00"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "LOW",
+      "nameEn": "Lo Wu",
+      "latitude": 22.52905,
+      "longitude": 114.11342,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 1
+    },
+    {
+      "id": "LHP",
+      "nameEn": "LOHAS Park",
+      "latitude": 22.29593,
+      "longitude": 114.269217,
+      "lineCodes": [
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "LOF",
+      "nameEn": "Lok Fu",
+      "latitude": 22.338,
+      "longitude": 114.187725,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "LMC",
+      "nameEn": "Lok Ma Chau",
+      "latitude": 22.5149,
+      "longitude": 114.0662,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 1
+    },
+    {
+      "id": "LOP",
+      "nameEn": "Long Ping",
+      "latitude": 22.447611,
+      "longitude": 114.02519,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "MOS",
+      "nameEn": "Ma On Shan",
+      "latitude": 22.424987,
+      "longitude": 114.231493,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "MEF",
+      "nameEn": "Mei Foo",
+      "latitude": 22.338168,
+      "longitude": 114.138347,
+      "lineCodes": [
+        "TML",
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "MOK",
+      "nameEn": "Mong Kok",
+      "latitude": 22.319566,
+      "longitude": 114.169329,
+      "lineCodes": [
+        "KTL",
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 15
+    },
+    {
+      "id": "MKK",
+      "nameEn": "Mong Kok East",
+      "latitude": 22.32216,
+      "longitude": 114.172585,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "NAC",
+      "nameEn": "Nam Cheong",
+      "latitude": 22.326498,
+      "longitude": 114.153982,
+      "lineCodes": [
+        "TML",
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        },
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "NTK",
+      "nameEn": "Ngau Tau Kok",
+      "latitude": 22.3156,
+      "longitude": 114.218956,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "NOP",
+      "nameEn": "North Point",
+      "latitude": 22.291464,
+      "longitude": 114.20048,
+      "lineCodes": [
+        "ISL",
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        },
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "OCP",
+      "nameEn": "Ocean Park",
+      "latitude": 22.248487,
+      "longitude": 114.174423,
+      "lineCodes": [
+        "SIL"
+      ],
+      "lines": [
+        {
+          "code": "SIL",
+          "name": "South Island Line",
+          "color": "#B5BD00"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "OLY",
+      "nameEn": "Olympic",
+      "latitude": 22.317865,
+      "longitude": 114.160523,
+      "lineCodes": [
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 12
+    },
+    {
+      "id": "POA",
+      "nameEn": "Po Lam",
+      "latitude": 22.322363,
+      "longitude": 114.257938,
+      "lineCodes": [
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "PRE",
+      "nameEn": "Prince Edward",
+      "latitude": 22.324496,
+      "longitude": 114.168266,
+      "lineCodes": [
+        "KTL",
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "QUB",
+      "nameEn": "Quarry Bay",
+      "latitude": 22.28894,
+      "longitude": 114.209407,
+      "lineCodes": [
+        "ISL",
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        },
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "SWH",
+      "nameEn": "Sai Wan Ho",
+      "latitude": 22.282125,
+      "longitude": 114.22232,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "SYP",
+      "nameEn": "Sai Ying Pun",
+      "latitude": 22.286625,
+      "longitude": 114.142842,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "SHT",
+      "nameEn": "Sha Tin",
+      "latitude": 22.382618,
+      "longitude": 114.187598,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "STW",
+      "nameEn": "Sha Tin Wai",
+      "latitude": 22.377065,
+      "longitude": 114.195038,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "SSP",
+      "nameEn": "Sham Shui Po",
+      "latitude": 22.330724,
+      "longitude": 114.162339,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "SKW",
+      "nameEn": "Shau Kei Wan",
+      "latitude": 22.27932,
+      "longitude": 114.229111,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 9
+    },
+    {
+      "id": "SKM",
+      "nameEn": "Shek Kip Mei",
+      "latitude": 22.3319,
+      "longitude": 114.16888,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "SHM",
+      "nameEn": "Shek Mun",
+      "latitude": 22.38771,
+      "longitude": 114.208375,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "SHS",
+      "nameEn": "Sheung Shui",
+      "latitude": 22.50137,
+      "longitude": 114.127848,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 11
+    },
+    {
+      "id": "SHW",
+      "nameEn": "Sheung Wan",
+      "latitude": 22.286518,
+      "longitude": 114.152838,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 10
+    },
+    {
+      "id": "SIH",
+      "nameEn": "Siu Hong",
+      "latitude": 22.411946,
+      "longitude": 113.978634,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 9
+    },
+    {
+      "id": "SOH",
+      "nameEn": "South Horizons",
+      "latitude": 22.243053,
+      "longitude": 114.148717,
+      "lineCodes": [
+        "SIL"
+      ],
+      "lines": [
+        {
+          "code": "SIL",
+          "name": "South Island Line",
+          "color": "#B5BD00"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "SUW",
+      "nameEn": "Sung Wong Toi",
+      "latitude": 22.32707,
+      "longitude": 114.190506,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "SUN",
+      "nameEn": "Sunny Bay",
+      "latitude": 22.33194,
+      "longitude": 114.02867,
+      "lineCodes": [
+        "DRL",
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "DRL",
+          "name": "Disneyland Resort Line",
+          "color": "#E777CB"
+        },
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 1
+    },
+    {
+      "id": "TAK",
+      "nameEn": "Tai Koo",
+      "latitude": 22.285197,
+      "longitude": 114.216338,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 9
+    },
+    {
+      "id": "TAP",
+      "nameEn": "Tai Po Market",
+      "latitude": 22.444268,
+      "longitude": 114.170227,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "TSH",
+      "nameEn": "Tai Shui Hang",
+      "latitude": 22.40767,
+      "longitude": 114.222335,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "TAW",
+      "nameEn": "Tai Wai",
+      "latitude": 22.372856,
+      "longitude": 114.178329,
+      "lineCodes": [
+        "EAL",
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        },
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 8
+    },
+    {
+      "id": "TWO",
+      "nameEn": "Tai Wo",
+      "latitude": 22.451025,
+      "longitude": 114.16129,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "TWH",
+      "nameEn": "Tai Wo Hau",
+      "latitude": 22.370815,
+      "longitude": 114.125135,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 2
+    },
+    {
+      "id": "TIH",
+      "nameEn": "Tin Hau",
+      "latitude": 22.28274,
+      "longitude": 114.191867,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "TIS",
+      "nameEn": "Tin Shui Wai",
+      "latitude": 22.44835,
+      "longitude": 114.004874,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 7
+    },
+    {
+      "id": "TIK",
+      "nameEn": "Tiu Keng Leng",
+      "latitude": 22.304297,
+      "longitude": 114.252637,
+      "lineCodes": [
+        "KTL",
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "TKW",
+      "nameEn": "To Kwa Wan",
+      "latitude": 22.316835,
+      "longitude": 114.187507,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "TKO",
+      "nameEn": "Tseung Kwan O",
+      "latitude": 22.30741,
+      "longitude": 114.259934,
+      "lineCodes": [
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 5
+    },
+    {
+      "id": "TST",
+      "nameEn": "Tsim Sha Tsui",
+      "latitude": 22.29759,
+      "longitude": 114.172304,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 12
+    },
+    {
+      "id": "TSY",
+      "nameEn": "Tsing Yi",
+      "latitude": 22.358453,
+      "longitude": 114.107457,
+      "lineCodes": [
+        "AEL",
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "AEL",
+          "name": "Airport Express",
+          "color": "#00888A"
+        },
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "TSW",
+      "nameEn": "Tsuen Wan",
+      "latitude": 22.373621,
+      "longitude": 114.117495,
+      "lineCodes": [
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 11
+    },
+    {
+      "id": "TWW",
+      "nameEn": "Tsuen Wan West",
+      "latitude": 22.367927,
+      "longitude": 114.110157,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 12
+    },
+    {
+      "id": "TUM",
+      "nameEn": "Tuen Mun",
+      "latitude": 22.395084,
+      "longitude": 113.973317,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 9
+    },
+    {
+      "id": "TUC",
+      "nameEn": "Tung Chung",
+      "latitude": 22.289255,
+      "longitude": 113.941387,
+      "lineCodes": [
+        "TCL"
+      ],
+      "lines": [
+        {
+          "code": "TCL",
+          "name": "Tung Chung Line",
+          "color": "#F7943E"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "UNI",
+      "nameEn": "University",
+      "latitude": 22.41407,
+      "longitude": 114.210255,
+      "lineCodes": [
+        "EAL"
+      ],
+      "lines": [
+        {
+          "code": "EAL",
+          "name": "East Rail Line",
+          "color": "#53B7E8"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "WAC",
+      "nameEn": "Wan Chai",
+      "latitude": 22.277371,
+      "longitude": 114.173013,
+      "lineCodes": [
+        "ISL"
+      ],
+      "lines": [
+        {
+          "code": "ISL",
+          "name": "Island Line",
+          "color": "#0071CE"
+        }
+      ],
+      "accessPointCount": 9
+    },
+    {
+      "id": "WHA",
+      "nameEn": "Whampoa",
+      "latitude": 22.3047,
+      "longitude": 114.189677,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "WCH",
+      "nameEn": "Wong Chuk Hang",
+      "latitude": 22.247997,
+      "longitude": 114.167635,
+      "lineCodes": [
+        "SIL"
+      ],
+      "lines": [
+        {
+          "code": "SIL",
+          "name": "South Island Line",
+          "color": "#B5BD00"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "WTS",
+      "nameEn": "Wong Tai Sin",
+      "latitude": 22.341654,
+      "longitude": 114.193881,
+      "lineCodes": [
+        "KTL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        }
+      ],
+      "accessPointCount": 10
+    },
+    {
+      "id": "WKS",
+      "nameEn": "Wu Kai Sha",
+      "latitude": 22.4294,
+      "longitude": 114.243797,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 3
+    },
+    {
+      "id": "YMT",
+      "nameEn": "Yau Ma Tei",
+      "latitude": 22.313087,
+      "longitude": 114.170522,
+      "lineCodes": [
+        "KTL",
+        "TWL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TWL",
+          "name": "Tsuen Wan Line",
+          "color": "#E2231A"
+        }
+      ],
+      "accessPointCount": 6
+    },
+    {
+      "id": "YAT",
+      "nameEn": "Yau Tong",
+      "latitude": 22.29786,
+      "longitude": 114.237152,
+      "lineCodes": [
+        "KTL",
+        "TKL"
+      ],
+      "lines": [
+        {
+          "code": "KTL",
+          "name": "Kwun Tong Line",
+          "color": "#00AB4E"
+        },
+        {
+          "code": "TKL",
+          "name": "Tseung Kwan O Line",
+          "color": "#7D499D"
+        }
+      ],
+      "accessPointCount": 4
+    },
+    {
+      "id": "YUL",
+      "nameEn": "Yuen Long",
+      "latitude": 22.446071,
+      "longitude": 114.035092,
+      "lineCodes": [
+        "TML"
+      ],
+      "lines": [
+        {
+          "code": "TML",
+          "name": "Tuen Ma Line",
+          "color": "#9A3820"
+        }
+      ],
+      "accessPointCount": 10
+    }
+  ]
+}
+
